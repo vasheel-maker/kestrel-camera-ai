@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' version '8.7.3' }
 android { namespace 'org.kestrel.camera'; compileSdk 35
- defaultConfig { applicationId 'org.kestrel.camera'; minSdk 29; targetSdk 35; versionCode 2; versionName '0.2.0' }
+ defaultConfig { applicationId 'org.kestrel.camera'; minSdk 29; targetSdk 35; versionCode 3; versionName '0.3.0' }
 }
 
 dependencies { testImplementation 'junit:junit:4.13.2' }
